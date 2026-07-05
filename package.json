@@ -1,0 +1,24 @@
+{
+  "name": "ww-kuji-v84",
+  "version": "8.4.0",
+  "description": "萬萬沒想到驚喜研究所｜Zeabur fixed Node builder rich menu odds upload",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node ./server.js",
+    "dev": "node --watch server.js",
+    "sync-richmenu": "node scripts/sync-richmenu.js",
+    "delete-richmenu": "node scripts/delete-richmenu.js",
+    "postinstall": "node -e \"require.resolve('express'); console.log('dependencies ok')\""
+  },
+  "engines": {
+    "node": ">=18.18.0"
+  },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "cookie-parser": "^1.4.6",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "jsonwebtoken": "^9.0.2"
+  }
+}
